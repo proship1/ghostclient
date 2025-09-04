@@ -1,0 +1,27 @@
+[
+  {
+    "content": "Initialize Git repository",
+    "status": "completed",
+    "activeForm": "Initializing Git repository"
+  },
+  {
+    "content": "Add files to staging area",
+    "status": "in_progress",
+    "activeForm": "Adding files to staging area"
+  },
+  {
+    "content": "Create initial commit",
+    "status": "pending",
+    "activeForm": "Creating initial commit"
+  },
+  {
+    "content": "Add remote repository",
+    "status": "pending",
+    "activeForm": "Adding remote repository"
+  },
+  {
+    "content": "Push to remote repository",
+    "status": "pending",
+    "activeForm": "Pushing to remote repository"
+  }
+]
